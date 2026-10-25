@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<title>AgriVision Pro | AI Crop Disease Detection | SKYLAB360</title>
+	<!-- =============== META =============== -->
+	<meta name="keywords" content="AgriVision Pro, AI crop disease detection, coconut disease detection, agricultural AI, precision agriculture drone, SKYLAB360">
+	<meta name="description" content="AgriVision Pro is SKYLAB360’s AI-powered early crop disease and pest detection platform, combining computer vision, crop-health analytics and a roadmap toward precision intervention.">
+	<meta name="format-detection" content="telephone=no">
+	<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+	<link rel="shortcut icon" href="images-vedios/FAV ICON.png">
+	<!-- =============== STYLE =============== -->
+	<link rel="stylesheet" href="css/critical.css">
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" integrity="sha512-Avb2QiuDEEvB4bZJYdft2mNjVShBftLdPG8FJ0V7irTLQ8Uo0qcPxh4Plq7G5tGm0rU+1SPhVotteLpBERwTkw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+	<style>
+		.preloader-active .preloader-cover{
+			height: 4000px;
+			transform: translate(-50%,-50%) rotate(45deg);
+		}
+		.preloader-cover{
+			height: 0;
+			width: 4000px;
+			top: 50%;
+			left: 50%;
+			transform: translate(-50%,-50%) rotate(45deg);
+			background: #131213;
+			position: fixed;
+			z-index: 999;
+			overflow: hidden;
+			transition: .8s cubic-bezier(0.65, 0.05, 0.36, 1) .3s;
+			overflow: hidden;
+			will-change: top, left;
+		}
+	</style>
+
+<style>
+/* AgriVision Pro page: scoped responsive layout to keep spacing predictable */
+.agri-page{color:#202a31;padding:54px 0 76px;background:#f7faf8}
+.agri-page *{box-sizing:border-box}
+.agri-wrap{width:min(1160px,calc(100% - 40px));margin:0 auto}
+.agri-hero{display:grid;grid-template-columns:minmax(0,1.02fr) minmax(0,.98fr);gap:38px;align-items:center;background:#fff;border:1px solid #e5ece7;border-radius:22px;padding:clamp(22px,4vw,48px);box-shadow:0 14px 40px rgba(23,54,39,.07);overflow:hidden}
+.agri-eyebrow{display:inline-flex;align-items:center;gap:8px;color:#237446;font-weight:800;letter-spacing:.11em;text-transform:uppercase;font-size:12px;margin:0 0 14px}
+.agri-eyebrow:before{content:"";width:24px;height:2px;background:#80b84b;display:inline-block}
+.agri-hero h1{font-size:clamp(32px,4vw,52px);line-height:1.08;letter-spacing:-.035em;color:#172c22;margin:0 0 18px}
+.agri-lead{font-size:18px;line-height:1.65;color:#3c4c43;margin:0 0 16px}
+.agri-copy{font-size:15px;line-height:1.8;color:#536159;margin:0}
+.agri-hero-media{position:relative;min-width:0}
+.agri-hero-media img{display:block;width:100%;height:clamp(230px,31vw,390px);object-fit:cover;object-position:center;border-radius:15px;border:1px solid #dfe8e1}
+.agri-image-note{font-size:12px;color:#65766a;margin:9px 2px 0;line-height:1.5}
+.agri-section{padding-top:58px}
+.agri-section-head{max-width:760px;margin:0 auto 28px;text-align:center}
+.agri-section-head h2{font-size:clamp(25px,3vw,36px);line-height:1.2;color:#172c22;margin:0 0 12px;letter-spacing:-.025em}
+.agri-section-head p{font-size:15px;line-height:1.75;color:#627067;margin:0}
+.agri-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.agri-card{min-width:0;background:#fff;border:1px solid #e4ebe5;border-radius:16px;overflow:hidden;box-shadow:0 8px 24px rgba(23,54,39,.045)}
+.agri-card img{display:block;width:100%;height:205px;object-fit:cover}
+.agri-card-body{padding:22px 22px 24px}
+.agri-card h3{font-size:19px;line-height:1.3;color:#1c3829;margin:0 0 9px}
+.agri-card p{font-size:14px;line-height:1.75;color:#59675e;margin:0}
+.agri-steps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;counter-reset:agristep}
+.agri-step{background:#fff;border:1px solid #e0e9e1;border-radius:14px;padding:20px 16px;min-width:0}
+.agri-step-num{display:flex;width:34px;height:34px;border-radius:50%;align-items:center;justify-content:center;background:#e9f5e9;color:#24683b;font-weight:800;margin-bottom:14px}
+.agri-step h3{font-size:16px;line-height:1.3;color:#1c3829;margin:0 0 8px}
+.agri-step p{font-size:13px;line-height:1.65;color:#59675e;margin:0}
+.agri-proof{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.agri-stat{background:#183c2a;color:#fff;padding:24px 18px;border-radius:14px;min-width:0}
+.agri-stat strong{display:block;font-size:clamp(24px,3vw,34px);line-height:1.15;margin-bottom:8px;overflow-wrap:anywhere}
+.agri-stat span{display:block;font-size:13px;line-height:1.6;color:#e0eee3}
+.agri-note{font-size:12px;color:#6d7a71;line-height:1.6;margin:14px 0 0}
+.agri-crops{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.agri-crop{background:#fff;border:1px solid #e4ebe5;border-radius:14px;overflow:hidden}
+.agri-crop img{display:block;width:100%;height:155px;object-fit:cover}
+.agri-crop div{padding:15px 16px 18px}
+.agri-crop h3{font-size:17px;color:#1c3829;margin:0 0 6px}
+.agri-crop p{font-size:13px;line-height:1.6;color:#59675e;margin:0}
+.agri-roadmap{background:#edf5ee;border:1px solid #dce9dd;border-radius:18px;padding:clamp(22px,4vw,38px);display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:center}
+.agri-roadmap h2{font-size:clamp(24px,3vw,32px);line-height:1.2;color:#173624;margin:0 0 12px}
+.agri-roadmap p{font-size:14px;line-height:1.8;color:#53665a;margin:0}
+.agri-roadmap ul{list-style:none;padding:0;margin:0;display:grid;gap:12px}
+.agri-roadmap li{font-size:14px;line-height:1.6;color:#304a38;padding-left:28px;position:relative}
+.agri-roadmap li:before{content:"✓";position:absolute;left:0;top:0;color:#287844;font-weight:900}
+.agri-cta{background:#173b29;color:#fff;border-radius:18px;padding:clamp(24px,4vw,40px);display:flex;justify-content:space-between;align-items:center;gap:24px}
+.agri-cta h2{font-size:clamp(24px,3vw,32px);line-height:1.2;margin:0 0 9px;color:#fff}
+.agri-cta p{font-size:14px;line-height:1.7;color:#e0eee3;margin:0;max-width:700px}
+.agri-cta a{display:inline-flex;justify-content:center;align-items:center;white-space:nowrap;padding:13px 20px;border-radius:8px;background:#a5d66a;color:#15331f;font-size:14px;font-weight:800;text-decoration:none;transition:transform .2s ease,background .2s ease}
+.agri-cta a:hover{background:#b8e484;transform:translateY(-1px)}
+@media(max-width:900px){.agri-hero{grid-template-columns:1fr;gap:24px}.agri-hero-media img{height:clamp(240px,50vw,400px)}.agri-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.agri-steps{grid-template-columns:repeat(2,minmax(0,1fr))}.agri-proof{grid-template-columns:repeat(2,minmax(0,1fr))}.agri-crops{grid-template-columns:repeat(2,minmax(0,1fr))}.agri-roadmap{grid-template-columns:1fr}}
+@media(max-width:560px){.agri-page{padding:28px 0 48px}.agri-wrap{width:calc(100% - 28px)}.agri-hero{padding:21px;border-radius:16px}.agri-lead{font-size:16px}.agri-section{padding-top:40px}.agri-grid,.agri-steps,.agri-proof,.agri-crops{grid-template-columns:1fr}.agri-card img{height:220px}.agri-crop img{height:190px}.agri-cta{align-items:flex-start;flex-direction:column}.agri-cta a{white-space:normal;width:100%}.agri-stat{padding:20px}.agri-stat strong{font-size:30px}}
+</style>
+
+</head>
+
+<body id="home" class="home preloader-active" style="background-image: url(images-vedios/bg-body.svg);">
+	<!--=============== PRELOADER ===============-->
+	<div class="preloader-cover">
+		<div class="preloader">
+			<div class="ajax-loader">
+				<div class="ajax-loader-logo">
+					<div class="ajax-loader-circle">
+						<svg class="ajax-loader-circle-spinner" viewBox="0 0 500 500" xml:space="preserve">
+							<circle cx="250" cy="250" r="239" />
+						</svg>
+					</div>
+					<div class="ajax-loader-letters"><img style="width: 90%;" src="images-vedios/FAV ICON.png" alt=""></div>
+				</div>
+			</div>
+		</div>
+	</div>
+	<!--============= PRELOADER END =============-->
+
+	<!--=============== HEADER ===============-->
+	<header class="header">
+		<div class="container">
+			<a href="#" class="nav-btn">
+				<span></span>
+				<span></span>
+				<span></span>
+			</a>
+			<div class="row align-items-center">
+				<!--=============== LOGO ===============-->
+				<div class="col-12 col-sm-6 col-lg-3 logo-item">
+					<a href="index.html" class="logo"><img src="images-vedios/skylablogo.png" alt="logo"></a>
+				</div>
+				<!--============= LOGO END =============-->
+				<div class="col-6 nav-menu-cover">
+					<!--============= NAV MENU =============-->
+					<nav class="nav-menu">
+						<ul class="nav-list">
+							<li>
+								<a href="index.html">Home</a>
+							</li>
+							<li class="dropdown">
+								<a href="#">Services <i class="fa fa-angle-down" aria-hidden="true"></i></a>
+								<ul>
+									<li><a href="autonomous-navigation.html">SkyNav Autonomous Navigation System</a></li>
+									<li class="active"><a href="agrivision-pro.html">AgriVision Pro</a></li>
+									<li><a href="vtol-drones.html">VTOL Drone Development & Sales</a></li>
+									<li><a href="creative-areilphotography.html">Creative Aerial Content</a></li>
+									<li><a href="drone-inspection.html">Drone Inspection</a></li>
+							</li>
+							<!--<li class="active"><a href="gallery.html">Gallery</a></li> -->
+							<li><a href="contacts.html">Contact Us</a></li>
+						</ul>
+					</nav>
+					<!--=========== NAV MENU END ===========-->
+				</div>
+				<div class="col-12 col-sm-6 col-lg-3">
+					<!--============ HEADER ICON ============-->
+					<ul class="header-icon soc-link">
+						<li><a target="_blank" href="https://www.instagram.com/skylab_360?utm_source=qr&igsh=MWZkcmJ0cGo5ZmVnbQ=="><i class="fa fa-instagram" aria-hidden="true"></i></a></li>
+						<li><a target="_blank" href="https://www.youtube.com/@Skylab360YT"><i class="fa-brands fa-youtube" aria-hidden="true"></i></a></li>
+					</ul>
+					<!--========== HEADER ICON END ==========-->
+				</div>
+			</div>
+		</div>
+	</header>
+	<!--============= HEADER END =============-->
+
+	<!--============== AGRIVISION PRO PAGE ==============-->
+	<main class="agri-page">
+	  <div class="agri-wrap">
+	    <section class="agri-hero" aria-labelledby="agri-title">
+	      <div>
+	        <p class="agri-eyebrow">SKYLAB360 · AI for Agriculture</p>
+	        <h1 id="agri-title">Agri-Vision Pro</h1>
+	        <p class="agri-lead"><strong>AI-Powered Early Disease Detection &amp; Precision Agriculture Drone Platform</strong></p>
+	        <p class="agri-copy">Agri-Vision Pro is being developed to help identify crop disease and pest conditions earlier using AI-assisted image analysis. The platform combines crop imaging, computer vision, crop-health assessment and drone-enabled workflows, with a roadmap toward targeted intervention.</p>
+	      </div>
+	      <div class="agri-hero-media">
+	        <img src="images-vedios/agri-dashboard.jpg" alt="Agri-Vision Pro AI crop-health dashboard prototype showing coconut canopy imagery and analysis panels" fetchpriority="high">
+	        <p class="agri-image-note">AI dashboard prototype shown in SKYLAB360’s Agri-Vision Pro project presentation.</p>
+	      </div>
+	    </section>
+
+	    <section class="agri-section" aria-labelledby="agri-focus-title">
+	      <div class="agri-section-head"><h2 id="agri-focus-title">From Crop Images to Actionable Intelligence</h2><p>Agri-Vision Pro focuses on plant-level crop-health information—not land surveying or mapping as a service.</p></div>
+	      <div class="agri-grid">
+	        <article class="agri-card"><img src="images-vedios/agri-coconut-trials.jpg" alt="Coconut canopy imagery from field navigation trials" loading="lazy"><div class="agri-card-body"><h3>AI Disease &amp; Pest Detection</h3><p>AI-assisted analysis of crop images to flag potential disease and pest conditions. Coconut is the initial crop focus, with further validation planned.</p></div></article>
+	        <article class="agri-card"><img src="images-vedios/agri-crop-health.jpg" alt="Close-up crop foliage used for crop-health assessment" loading="lazy"><div class="agri-card-body"><h3>Plant-Level Crop Health</h3><p>Computer-vision workflows designed to support crop-health assessment and more informed decisions at plant level.</p></div></article>
+	        <article class="agri-card"><img src="images-vedios/agri-drone-prototype.jpg" alt="Agricultural drone prototype for precision crop-care development" loading="lazy"><div class="agri-card-body"><h3>Drone-Enabled Crop Care</h3><p>Drone platform integration and autonomous navigation are part of the development pathway. Precision spraying remains under development and validation.</p></div></article>
+	      </div>
+	    </section>
+
+	    <section class="agri-section" aria-labelledby="agri-workflow-title">
+	      <div class="agri-section-head"><h2 id="agri-workflow-title">How the Intelligent Workflow Works</h2><p>The project roadmap connects crop observation with AI-supported decisions and future precision intervention.</p></div>
+	      <div class="agri-steps">
+	        <article class="agri-step"><div class="agri-step-num">01</div><h3>Scanning</h3><p>Capture crop and canopy images for analysis.</p></article>
+	        <article class="agri-step"><div class="agri-step-num">02</div><h3>Detection</h3><p>AI-assisted identification of potential pest and disease conditions.</p></article>
+	        <article class="agri-step"><div class="agri-step-num">03</div><h3>Analysis</h3><p>Assess crop-health signals through the AI processing workflow.</p></article>
+	        <article class="agri-step"><div class="agri-step-num">04</div><h3>Decision</h3><p>Support AI-assisted mission planning and follow-up decisions.</p></article>
+	        <article class="agri-step"><div class="agri-step-num">05</div><h3>Intervention</h3><p>Targeted precision intervention is a development-stage capability.</p></article>
+	      </div>
+	    </section>
+
+	    <section class="agri-section" aria-labelledby="agri-progress-title">
+	      <div class="agri-section-head"><h2 id="agri-progress-title">Project Progress So Far</h2><p>Figures below are reported in SKYLAB360’s Agri-Vision Pro presentation and describe project progress, not independently certified performance.</p></div>
+	      <div class="agri-proof">
+	        <div class="agri-stat"><strong>100,000+</strong><span>Coconut-tree images tested</span></div>
+	        <div class="agri-stat"><strong>600+</strong><span>Farmers engaged</span></div>
+	        <div class="agri-stat"><strong>12,000+</strong><span>Coconut trees represented in the AI training work, as reported in the project materials</span></div>
+	        <div class="agri-stat"><strong>60%</strong><span>Current detection accuracy reported in the presentation; 90%+ is the target, not a current result</span></div>
+	      </div>
+	      <p class="agri-note">The presentation also reports field activity across Pattambi and Chittur in Palakkad district, coconut-canopy navigation trials using a DJI Tello, and an AI dashboard prototype that flagged a Mandari infection. Results should be validated on representative field data before commercial performance claims are made.</p>
+	    </section>
+
+	    <section class="agri-section" aria-labelledby="agri-crops-title">
+	      <div class="agri-section-head"><h2 id="agri-crops-title">Initial Crop Focus &amp; Expansion</h2><p>Coconut is the starting point. Multi-crop validation is a planned next stage.</p></div>
+	      <div class="agri-crops">
+	        <article class="agri-crop"><img src="images-vedios/agri-coconut-trials.jpg" alt="Coconut palm canopy" loading="lazy"><div><h3>Coconut</h3><p>Initial focus for AI-assisted disease and pest detection.</p></div></article>
+	        <article class="agri-crop"><img src="images-vedios/agri-paddy.jpg" alt="Paddy rice crop" loading="lazy"><div><h3>Paddy</h3><p>Planned disease and pest detection validation.</p></div></article>
+	        <article class="agri-crop"><img src="images-vedios/agri-coffee.jpg" alt="Coffee crop and coffee cherries" loading="lazy"><div><h3>Coffee</h3><p>Planned canopy-health and ripeness assessment.</p></div></article>
+	        <article class="agri-crop"><img src="images-vedios/agri-rubber.jpg" alt="Rubber tree in a plantation" loading="lazy"><div><h3>Rubber</h3><p>Planned tapping-panel disease detection focus.</p></div></article>
+	      </div>
+	      <p class="agri-note">Tea is also identified in the project materials as a future crop for leaf-blight and pest monitoring.</p>
+	    </section>
+
+	    <section class="agri-section" aria-labelledby="agri-tech-title">
+	      <div class="agri-roadmap">
+	        <div><h2 id="agri-tech-title">Designed for Practical Field Conditions</h2><p>The platform roadmap combines AI, computer vision and onboard processing to support agricultural workflows in varied field conditions. Specific functionality depends on development, integration and validation progress.</p></div>
+	        <ul><li>AI-assisted crop monitoring and disease detection</li><li>Edge AI and a workflow designed for low-connectivity environments</li><li>Autonomous flight and navigation integration</li><li>AI-assisted mission planning and crop-health reporting</li><li>Targeted precision spraying under development</li></ul>
+	      </div>
+	    </section>
+
+	    <section class="agri-section" aria-label="Contact SKYLAB360 about Agri-Vision Pro">
+	      <div class="agri-cta"><div><h2>Building the Future of Autonomous Agriculture</h2><p>Interested in field trials, research collaboration, pilot deployments or Agri-Vision Pro? Contact SKYLAB360 to discuss your crop, use case and partnership requirements.</p></div><a href="contacts.html">Discuss a Project <span aria-hidden="true">&nbsp;→</span></a></div>
+	    </section>
+	  </div>
+	</main>
+
+		<!--======================= FOOTER =======================-->
+		<footer>
+			<div class="container">			
+				<div class="footer-bottom">
+					<div class="row align-items-center footerr">
+						<div class="copyright">
+							<p>SKYLAB360 © 2024. All Rights Reserved.</p>
+						</div>
+					</div>
+				</div>	
+			</div>
+		</footer>
+		<!--===================== FOOTER END =====================-->
+
+	<!--======================= Whatsapp =======================-->
+	<a class="whatsapp" href="https://wa.me/918301083231">
+		<i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+		<span>
+			<img src="images-vedios/icon-tab-1.svg" alt="">
+		</span>
+	</a>
+	<!--===================== Whatsapp END =====================-->
+
+	<!-- =============== STYLE =============== -->
+	<link rel="stylesheet" href="css/slick.min.css">
+	<link rel="stylesheet" href="css/bootstrap-grid.css">
+	<link rel="stylesheet" href="css/font-awesome.min.css">
+	<link rel="stylesheet" href="css/style.css">
+
+	<!--=============== TEMPLATE SCRIPT ===============-->
+	<script src="https://code.jquery.com/jquery-2.2.4.min.js"></script>
+	<script src="https://unpkg.com/masonry-layout@4/dist/masonry.pkgd.min.js"></script>
+	<script src="https://cdn.jsdelivr.net/gh/fancyapps/fancybox@3.5.7/dist/jquery.fancybox.min.js"></script>
+	<script src="js/slick.min.js"></script>
+	<script src="js/scripts.js"></script>
+</body>
+</html>

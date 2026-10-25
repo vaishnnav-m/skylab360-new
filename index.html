@@ -32,6 +32,35 @@
 			will-change: top, left;
 		}
 	</style>
+
+	<style>
+	/* Homepage-only services redesign; the hero and remaining page styles stay unchanged. */
+	.skylab-services { padding: 52px 24px 66px; background: linear-gradient(180deg,#f8fbfd 0%,#f1f6f9 100%); }
+	.skylab-services-inner { max-width: 1340px; margin: 0 auto; }
+	.skylab-services-heading { text-align:center; margin:0 auto 28px; }
+	.skylab-eyebrow { display:flex; align-items:center; justify-content:center; gap:12px; color:#10263d; font-size:10px; font-weight:800; letter-spacing:1.7px; margin-bottom:13px; }
+	.skylab-eyebrow span { display:block; width:30px; height:1px; background:#16c784; }
+	.skylab-services-heading h2 { color:#10263d; font-size:clamp(23px,2.2vw,30px); line-height:1.25; font-weight:750; margin:0 0 9px; letter-spacing:-.5px; }
+	.skylab-services-heading p { color:#71839a; font-size:14px; line-height:1.65; margin:0; }
+	.skylab-service-grid { display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); gap:18px; align-items:stretch; }
+	.skylab-service-card { --accent:#09a873; display:flex; flex-direction:column; min-width:0; overflow:hidden; text-decoration:none!important; color:#10263d!important; background:#fff; border:1px solid rgba(17,44,68,.055); border-radius:13px; box-shadow:0 8px 22px rgba(18,51,76,.075); transition:transform .22s ease,box-shadow .22s ease; }
+	.skylab-service-card:hover { transform:translateY(-5px); box-shadow:0 14px 30px rgba(18,51,76,.13); }
+	.skylab-service-card.agri-card { --accent:#438a66; } .skylab-service-card.vtol-card { --accent:#2875e7; } .skylab-service-card.inspection-card { --accent:#6650cf; } .skylab-service-card.aerial-card { --accent:#ee526f; }
+	.skylab-service-image { height:132px; position:relative; overflow:visible; background:#e8f0f5; }
+	.skylab-service-image:after { content:""; position:absolute; z-index:1; left:0; right:0; bottom:-1px; height:5px; background:var(--accent); }
+	.skylab-service-image img { display:block; width:100%; height:100%; object-fit:cover; }
+	.skylab-service-icon { position:absolute; z-index:2; left:16px; bottom:-17px; display:flex; width:39px; height:39px; justify-content:center; align-items:center; color:#fff; background:var(--accent); border:3px solid #fff; border-radius:50%; box-shadow:0 4px 10px rgba(12,37,59,.14); font-size:14px; }
+	.skylab-service-copy { position:relative; display:flex; flex:1; flex-direction:column; padding:27px 17px 17px; min-height:183px; }
+	.skylab-service-copy h3 { margin:0 0 3px; color:#10263d; font-size:15px; line-height:1.3; font-weight:750; letter-spacing:-.15px; }
+	.skylab-service-copy h4 { margin:0 0 10px; color:#465d74; font-size:11px; line-height:1.45; font-weight:650; }
+	.skylab-service-copy p { margin:0 0 22px; color:#75869a; font-size:11px; line-height:1.6; }
+	.skylab-service-arrow { display:flex; align-items:center; justify-content:center; width:26px; height:26px; margin-top:auto; margin-left:auto; color:#fff; background:var(--accent); border-radius:50%; font-size:10px; transition:transform .2s ease; }
+	.skylab-service-card:hover .skylab-service-arrow { transform:translateX(3px); }
+	@media(max-width:1100px) { .skylab-service-grid { grid-template-columns:repeat(3,minmax(0,1fr)); } }
+	@media(max-width:700px) { .skylab-services { padding:40px 16px 48px; } .skylab-service-grid { grid-template-columns:repeat(2,minmax(0,1fr)); gap:13px; } .skylab-service-image { height:115px; } .skylab-service-copy { padding:26px 13px 14px; min-height:195px; } .skylab-service-copy h3 { font-size:14px; } .skylab-service-copy h4,.skylab-service-copy p { font-size:10.5px; } .desktop-break { display:none; } }
+	@media(max-width:430px) { .skylab-service-grid { grid-template-columns:1fr; gap:16px; } .skylab-service-image { height:165px; } .skylab-service-copy { min-height:150px; padding-left:17px; padding-right:17px; } }
+	</style>
+
 </head>
 
 <body id="home" class="home preloader-active" style="background-image: url(images-vedios/bg-body.svg);">
@@ -70,20 +99,18 @@
 					<!--============= NAV MENU =============-->
 					<nav class="nav-menu">
 						<ul class="nav-list">
-							<li class="active">
-								<a href="index.html">Home</a>
-							</li>
-							<li class="dropdown ">
-								<a href="#">Services <i class="fa fa-angle-down" aria-hidden="true"></i></a>
+							<li class="active"><a href="index.html">Home</a></li>
+							<li class="dropdown">
+								<a href="#services">Services <i class="fa fa-angle-down" aria-hidden="true"></i></a>
 								<ul>
-									<li><a href="surveying-mapping.html">Surveying / Mapping</a></li>
-									<li><a href="creative-areilphotography.html">Creative Aerial Content</a></li>									
+									<li><a href="autonomous-navigation.html">SkyNav Autonomous Navigation System</a></li>
+									<li><a href="agrivision-pro.html">AgriVision Pro</a></li>
+									<li><a href="vtol-drones.html">VTOL Drone Development &amp; Sales</a></li>
 									<li><a href="drone-inspection.html">Drone Inspection</a></li>
-									<li><a href="drone-training.html">Drone course</a></li>
+									<li><a href="creative-areilphotography.html">Creative Aerial Content</a></li>
 								</ul>
 							</li>
-							<!--<li><a href="gallery.html">Gallery</a></li> -->
-							<li><a href="contacts.html">Contact Us</a></li>
+							<li><a href="contacts.html">Contact</a></li>
 						</ul>
 					</nav>
 					<!--=========== NAV MENU END ===========-->
@@ -135,8 +162,8 @@
 						<div class="price-info">
 							<h2>WE ARE SKYLAB 360</h2>
 							<p>SKYLAB360 is a Deep Tech and AI-driven technology company developing intelligent autonomous systems and advanced drone solutions.
-We combine artificial intelligence, computer vision, edge computing, autonomous flight and aerial data technologies to build practical solutions for agriculture, surveying, inspection and other critical industries.
-Our technologies include autonomous onboard AI systems, precision agriculture solutions, drone surveying and mapping, aerial inspection, photogrammetry, 3D modelling and intelligent aerial data processing.</p>
+We combine artificial intelligence, computer vision, edge computing and autonomous flight technologies to build practical solutions for agriculture, inspection and other critical industries.
+Our focus includes autonomous navigation systems, AgriVision Pro for agriculture, VTOL drone development and sales, onboard AI, aerial inspection and intelligent data processing.</p>
 						</div>
 					</div>
 				</div>
@@ -144,46 +171,39 @@ Our technologies include autonomous onboard AI systems, precision agriculture so
 		</section>
 		<!--=============== BEST PRICES AND ===============-->
 
-		<!--================ GALLERY BLOCK ================-->
-		<section class="serv-block">
-			<a href="surveying-mapping.html" class="serv-block-item">
-				<span class="border-item"></span>
-				<img class="lazy" loading="lazy" src="images-vedios/surveying-home-page.jpg" data-src="images-vedios/surveying-home-page.jpg" alt="img">
-				<div class="serv-block-info">
-					<h4>Surveying / Mapping</h4>
-					<p>We’re SKYLAB360, delivering precise and reliable commercial drone services. We specialise in aerial LIDAR survey mapping, primarily....</p>
-					<span>read more</span>
-				</div>
-			</a>
-			<a href="creative-areilphotography.html" class="serv-block-item">
-				<span class="border-item"></span>
-				<img class="lazy" loading="lazy" src="images-vedios/aerial-front.jpg" data-src="images-vedios/AA.jpeg" alt="img">
-				<div class="serv-block-info">
-					<h4>Creative Aerial Content</h4>
-					<p>Our Drone cinematographer catches stunning footage of events with 4k Resolution and 20 Megapixel Drone Images while sustaining audience....</p>
-					<span>read more</span>
-				</div>
-			</a>
-			<a href="drone-training.html" class="serv-block-item">
-				<span class="border-item"></span>
-				<img class="lazy" loading="lazy" src="images-vedios/drone-course-front.jpg" data-src="images-vedios/drone-course-front" alt="img">
-				<div class="serv-block-info">
-					<h4>drone course</h4>
-					<p>Upgrade your skills in a demanding career of drone technology. No prior experience is required to get started.SKYLAB 360....</p>
-					<span>read more</span>
-				</div>
-			</a>
-			<a href="drone-inspection.html" class="serv-block-item">
-				<span class="border-item"></span>
-				<img class="lazy" loading="lazy" src="images-vedios/droneinspection-front.jpg" data-src="images-vedios/droneinspection-front" alt="img">
-				<div class="serv-block-info">
-					<h4>Drone Inspection</h4>
-					<p>SKYLAB 360 provides detailed and quick drone inspection for critical asset infrastructure. Our fleet of drones and drone pilots across the....</p>
-					<span>read more</span>
-				</div>
-			</a>
+		<!--================= SERVICES =================-->
+		<section class="skylab-services" id="services">
+		  <div class="skylab-services-inner">
+		    <div class="skylab-services-heading">
+		      <div class="skylab-eyebrow"><span></span> OUR SERVICES <span></span></div>
+		      <h2>Innovative Drone Solutions for Real-World Impact</h2>
+		      <p>From intelligent navigation to precision agriculture, we deliver advanced drone and AI solutions<br class="desktop-break"> built for a smarter, more sustainable future.</p>
+		    </div>
+		    <div class="skylab-service-grid">
+		      <a href="autonomous-navigation.html" class="skylab-service-card sky-nav-card">
+		        <div class="skylab-service-image"><img src="images-vedios/banner-2.jpg" alt="Autonomous drone navigation over terrain"><span class="skylab-service-icon"><i class="fa-solid fa-location-arrow"></i></span></div>
+		        <div class="skylab-service-copy"><h3>SkyNav</h3><h4>Autonomous Navigation System</h4><p>Intelligent navigation for autonomous drones and robotic platforms with AI, computer vision and sensor fusion.</p><span class="skylab-service-arrow"><i class="fa-solid fa-arrow-right"></i></span></div>
+		      </a>
+		      <a href="agrivision-pro.html" class="skylab-service-card agri-card">
+		        <div class="skylab-service-image"><img src="images-vedios/agri-crop-health.jpg" alt="AI-powered crop health monitoring in a field"><span class="skylab-service-icon"><i class="fa-solid fa-leaf"></i></span></div>
+		        <div class="skylab-service-copy"><h3>AgriVision Pro</h3><h4>AI-Powered Crop Health Monitoring</h4><p>Early disease detection, pest analysis and precision agriculture using AI and computer vision.</p><span class="skylab-service-arrow"><i class="fa-solid fa-arrow-right"></i></span></div>
+		      </a>
+		      <a href="vtol-drones.html" class="skylab-service-card vtol-card">
+		        <div class="skylab-service-image"><img src="images-vedios/agri-drone-prototype.jpg" alt="Drone platform for VTOL development and sales"><span class="skylab-service-icon"><i class="fa-solid fa-plane"></i></span></div>
+		        <div class="skylab-service-copy"><h3>VTOL Drone</h3><h4>Development &amp; Sales</h4><p>Next-generation VTOL drone platforms for extended range, multi-role missions and custom solutions.</p><span class="skylab-service-arrow"><i class="fa-solid fa-arrow-right"></i></span></div>
+		      </a>
+		      <a href="drone-inspection.html" class="skylab-service-card inspection-card">
+		        <div class="skylab-service-image"><img src="images-vedios/droneinspection_banner.jpg" alt="Drone inspection of industrial infrastructure"><span class="skylab-service-icon"><i class="fa-solid fa-shield-halved"></i></span></div>
+		        <div class="skylab-service-copy"><h3>Drone Inspection</h3><h4>Safe. Accurate. Efficient.</h4><p>Infrastructure, industrial and asset inspection with high-resolution imaging and analytics.</p><span class="skylab-service-arrow"><i class="fa-solid fa-arrow-right"></i></span></div>
+		      </a>
+		      <a href="creative-areilphotography.html" class="skylab-service-card aerial-card">
+		        <div class="skylab-service-image"><img src="images-vedios/creative-areial-content.jpg" alt="Creative aerial photography from a drone"><span class="skylab-service-icon"><i class="fa-solid fa-photo-film"></i></span></div>
+		        <div class="skylab-service-copy"><h3>Creative Aerial Content</h3><h4>Stunning Views. Unique Perspectives.</h4><p>Professional aerial photography and videography for brands, events and storytelling.</p><span class="skylab-service-arrow"><i class="fa-solid fa-arrow-right"></i></span></div>
+		      </a>
+		    </div>
+		  </div>
 		</section>
-		<!--============== GALLERY BLOCK END ==============-->
+		<!--=============== SERVICES END ===============-->
 
 	</main>
 	<!--================== MAIN CONTENT END ==================-->
