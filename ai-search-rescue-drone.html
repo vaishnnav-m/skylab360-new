@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<title>AI Powered Search &amp; Rescue Drone | SKYLAB360</title>
+	<link rel="canonical" href="https://www.skylab360.in/ai-search-rescue-drone.html">
+	<meta name="theme-color" content="#080c11">
+	<meta property="og:type" content="website">
+	<meta property="og:site_name" content="SKYLAB360">
+	<meta property="og:title" content="AI Powered Search &amp; Rescue Drone | SKYLAB360">
+	<meta property="og:description" content="SKYLAB360’s AI-powered autonomous drone for inspection and search-and-rescue in hazardous, GPS-denied environments, combining LiDAR SLAM, RGB-D and onboard AI survivor detection.">
+	<meta property="og:url" content="https://www.skylab360.in/ai-search-rescue-drone.html">
+	<meta property="og:image" content="https://www.skylab360.in/images-vedios/sar-drone-prototype.jpg">
+	<meta name="twitter:card" content="summary_large_image">
+	<!-- =============== META =============== -->
+	<meta name="keywords" content="AI search and rescue drone, autonomous rescue drone, LiDAR SLAM drone, survivor detection, GPS-denied navigation, SKYLAB360">
+	<meta name="description" content="SKYLAB360’s AI-powered autonomous drone for inspection and search-and-rescue in hazardous, GPS-denied environments, combining LiDAR SLAM, RGB-D and onboard AI survivor detection.">
+	<meta name="format-detection" content="telephone=no">
+	<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+	<link rel="shortcut icon" href="images-vedios/FAV ICON.png">
+	<!-- =============== STYLE =============== -->
+	<link rel="preload" href="fonts/open-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+	<link rel="stylesheet" href="css/critical.css">
+	<link rel="stylesheet" href="css/fa-lite.css">
+	<style>
+		.preloader-active .preloader-cover{
+			height: 4000px;
+			transform: translate(-50%,-50%) rotate(45deg);
+		}
+		.preloader-cover{
+			height: 0;
+			width: 4000px;
+			top: 50%;
+			left: 50%;
+			transform: translate(-50%,-50%) rotate(45deg);
+			background: #131213;
+			position: fixed;
+			z-index: 999;
+			overflow: hidden;
+			transition: .8s cubic-bezier(0.65, 0.05, 0.36, 1) .3s;
+			overflow: hidden;
+			will-change: top, left;
+		}
+	</style>
+
+<style>
+/* Agri-Vision Pro: consistent dark theme, predictable alignment and responsive cards */
+.ins-page{color:#f2f4f6;padding:132px 0 76px;background:#080a0d}
+.ins-page *{box-sizing:border-box}
+.ins-wrap{width:min(1160px,calc(100% - 40px));margin:0 auto}
+.ins-hero{display:grid;grid-template-columns:minmax(0,1.02fr) minmax(0,.98fr);gap:38px;align-items:center;background:#11151a;border:1px solid #2b323a;border-radius:22px;padding:clamp(22px,4vw,48px);box-shadow:0 14px 40px rgba(0,0,0,.28);overflow:hidden}
+.ins-eyebrow{display:inline-flex;align-items:center;gap:8px;color:#8ab4ff;font-weight:800;letter-spacing:.11em;text-transform:uppercase;font-size:12px;margin:0 0 14px}
+.ins-eyebrow:before{content:"";width:24px;height:2px;background:#8ab4ff;display:inline-block}
+.ins-hero h1{font-size:clamp(32px,4vw,52px);line-height:1.08;letter-spacing:-.035em;color:#fff;margin:0 0 18px}
+.ins-lead{font-size:18px;line-height:1.65;color:#e2e7ec;margin:0 0 16px}
+.ins-copy{font-size:15px;line-height:1.8;color:#b8c1cb;margin:0}
+.ins-hero-media{position:relative;min-width:0}
+.ins-hero-media img{display:block;width:100%;height:clamp(230px,31vw,390px);object-fit:cover;object-position:center;border-radius:15px;border:1px solid #343d47}
+.ins-image-note{font-size:12px;color:#a5afb9;margin:9px 2px 0;line-height:1.5}
+.ins-section{padding-top:58px}
+.ins-section-head{max-width:760px;margin:0 0 28px;text-align:left}
+.ins-section-head h2{font-size:clamp(25px,3vw,36px);line-height:1.2;color:#fff;margin:0 0 12px;letter-spacing:-.025em}
+.ins-section-head p{font-size:15px;line-height:1.75;color:#aeb8c2;margin:0}
+.ins-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;align-items:stretch}
+.ins-card{min-width:0;background:#11151a;border:1px solid #2b323a;border-radius:16px;overflow:hidden;box-shadow:0 8px 24px rgba(0,0,0,.18);height:100%}
+.ins-card img{display:block;width:100%;height:205px;object-fit:cover}
+.ins-card-body{padding:22px 22px 24px}
+.ins-card h3{font-size:19px;line-height:1.3;color:#f5f7f9;margin:0 0 9px}
+.ins-card p{font-size:14px;line-height:1.75;color:#b8c1cb;margin:0}
+.ins-steps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;align-items:stretch;counter-reset:agristep}
+.ins-step{background:#11151a;border:1px solid #2b323a;border-radius:14px;padding:20px 16px;min-width:0;height:100%}
+.ins-step-num{display:flex;width:34px;height:34px;border-radius:50%;align-items:center;justify-content:center;background:#222d4a;color:#bcd0ff;font-weight:800;margin-bottom:14px}
+.ins-step h3{font-size:16px;line-height:1.3;color:#f5f7f9;margin:0 0 8px}
+.ins-step p{font-size:13px;line-height:1.65;color:#b8c1cb;margin:0}
+.ins-proof{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;align-items:stretch}
+.ins-stat{background:#151b20;color:#fff;border:1px solid #2b323a;padding:24px 18px;border-radius:14px;min-width:0;height:100%}
+.ins-stat strong{display:block;font-size:clamp(24px,3vw,34px);line-height:1.15;margin-bottom:8px;overflow-wrap:anywhere;color:#bcd0ff}
+.ins-stat span{display:block;font-size:13px;line-height:1.6;color:#d0d7de}
+.ins-note{font-size:12px;color:#9ea9b4;line-height:1.6;margin:14px 0 0}
+.ins-crops{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;align-items:stretch}
+.ins-crop{background:#11151a;border:1px solid #2b323a;border-radius:14px;overflow:hidden;min-width:0;height:100%}
+.ins-crop img{display:block;width:100%;height:155px;object-fit:cover}
+.ins-crop div{padding:15px 16px 18px}
+.ins-crop h3{font-size:17px;color:#f5f7f9;margin:0 0 6px}
+.ins-crop p{font-size:13px;line-height:1.6;color:#b8c1cb;margin:0}
+.ins-roadmap{background:#11141d;border:1px solid #2b3447;border-radius:18px;padding:clamp(22px,4vw,38px);display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:center}
+.ins-roadmap h2{font-size:clamp(24px,3vw,32px);line-height:1.2;color:#fff;margin:0 0 12px}
+.ins-roadmap p{font-size:14px;line-height:1.8;color:#b8c1cb;margin:0}
+.ins-roadmap ul{list-style:none;padding:0;margin:0;display:grid;gap:12px}
+.ins-roadmap li{font-size:14px;line-height:1.6;color:#d6dbe8;padding-left:28px;position:relative}
+.ins-roadmap li:before{content:"✓";position:absolute;left:0;top:0;color:#8ab4ff;font-weight:900}
+.ins-cta{background:#151b20;border:1px solid #2b323a;color:#fff;border-radius:18px;padding:clamp(24px,4vw,40px);display:flex;justify-content:space-between;align-items:center;gap:24px}
+.ins-cta h2{font-size:clamp(24px,3vw,32px);line-height:1.2;margin:0 0 9px;color:#fff}
+.ins-cta p{font-size:14px;line-height:1.7;color:#c5cdd5;margin:0;max-width:700px}
+.ins-cta a{display:inline-flex;justify-content:center;align-items:center;white-space:nowrap;padding:13px 20px;border-radius:8px;background:#8ab4ff;color:#0a1530;font-size:14px;font-weight:800;text-decoration:none;transition:transform .2s ease,background .2s ease}
+.ins-cta a:hover{background:#a8c4ff;transform:translateY(-1px)}
+.ins-faq-list{list-style:none;padding:0;margin:0;display:grid;gap:14px;counter-reset:faq;max-width:100%}
+.ins-faq-item{counter-increment:faq;display:grid;grid-template-columns:44px minmax(0,1fr);gap:14px;align-items:start;padding:22px;background:#11151a;border:1px solid #2b323a;border-radius:14px;min-width:0}
+.ins-faq-item:before{content:counter(faq);display:flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:9px;background:#222d4a;color:#bcd0ff;font-size:15px;font-weight:800}
+.ins-faq-item h3{font-size:16px;line-height:1.45;color:#fff;margin:0 0 8px;text-align:left}
+.ins-faq-item p{font-size:14px;line-height:1.75;color:#bdc6cf;margin:0;text-align:left}
+@media(max-width:900px){.ins-hero{grid-template-columns:1fr;gap:24px}.ins-hero-media img{height:clamp(240px,50vw,400px)}.ins-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.ins-steps{grid-template-columns:repeat(2,minmax(0,1fr))}.ins-proof{grid-template-columns:repeat(2,minmax(0,1fr))}.ins-crops{grid-template-columns:repeat(2,minmax(0,1fr))}.ins-roadmap{grid-template-columns:1fr}}
+@media(max-width:560px){.ins-page{padding:112px 0 48px}.ins-wrap{width:calc(100% - 28px)}.ins-hero{padding:21px;border-radius:16px}.ins-lead{font-size:16px}.ins-section{padding-top:40px}.ins-grid,.ins-steps,.ins-proof,.ins-crops{grid-template-columns:1fr}.ins-card img{height:220px}.ins-crop img{height:190px}.ins-cta{align-items:flex-start;flex-direction:column}.ins-cta a{white-space:normal;width:100%}.ins-stat{padding:20px}.ins-stat strong{font-size:30px}.ins-faq-item{grid-template-columns:34px minmax(0,1fr);gap:11px;padding:16px}.ins-faq-item:before{width:30px;height:30px}}
+
+.ins-steps.six{grid-template-columns:repeat(6,minmax(0,1fr))}
+.ins-grid.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+.ins-split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:26px;align-items:center}
+.ins-split img{display:block;width:100%;border-radius:15px;border:1px solid #343d47}
+.ins-list{list-style:none;padding:0;margin:0;display:grid;gap:14px}
+.ins-list li{background:#11151a;border:1px solid #2b323a;border-radius:12px;padding:15px 18px;font-size:14px;line-height:1.65;color:#c5cdd5}
+.ins-list li strong{display:block;color:#fff;font-size:15px;margin-bottom:3px}
+.ins-card .ins-tag{display:inline-block;font-size:11px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:#8ab4ff;margin-bottom:8px}
+.ins-card.text-only .ins-card-body{padding:22px}
+@media(max-width:1100px){.ins-steps.six{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:900px){.ins-split{grid-template-columns:1fr}}
+@media(max-width:560px){.ins-steps.six,.ins-grid.two{grid-template-columns:1fr}}
+</style>
+<style id="skylab-commerce-header-css">
+.header .container>.row{display:flex;align-items:center;flex-wrap:nowrap;gap:14px}.header .logo-item{flex:0 0 22%;max-width:22%}.header .nav-menu-cover{flex:1 1 auto;max-width:none;min-width:0}.header .nav-list{display:flex;align-items:center;gap:clamp(10px,1.4vw,22px);white-space:nowrap}.header .nav-list>li>a{font-size:13px}.skylab-commerce-tools{display:flex;align-items:center;justify-content:flex-end;gap:10px;flex:0 0 auto;margin:0;padding:0;list-style:none}.skylab-commerce-tools a,.skylab-search-toggle{display:inline-flex;align-items:center;justify-content:center;width:35px;height:35px;border:1px solid #263747;border-radius:50%;background:#0d151e;color:#eaf4ff!important;text-decoration:none;font-size:14px;cursor:pointer}.skylab-commerce-tools a:hover,.skylab-search-toggle:hover{background:#173047;border-color:#5e9bc4}.skylab-search-panel{display:none;position:absolute;right:20px;top:calc(100% + 8px);z-index:1000;padding:10px;background:#0c131b;border:1px solid #293b4c;border-radius:12px;box-shadow:0 12px 35px #0008}.skylab-search-panel.open{display:flex;gap:8px}.skylab-search-panel input{width:210px;max-width:55vw;background:#111d28;border:1px solid #34495b;border-radius:7px;color:#fff;padding:10px}.skylab-search-panel button{border:0;border-radius:7px;background:#dff1ff;color:#07121c;padding:0 12px;font-weight:700}.skylab-commerce-wrap{position:relative;flex:0 0 auto}.skylab-cart-count{font-size:10px;line-height:16px;min-width:16px;height:16px;border-radius:50%;background:#70c8ff;color:#07121c;position:absolute;right:-3px;top:-4px;text-align:center;font-weight:800}@media(max-width:1100px){.header .container>.row{flex-wrap:wrap}.header .logo-item{flex:1 1 55%;max-width:55%}.header .nav-menu-cover{order:3;flex:1 1 100%;max-width:100%}.skylab-commerce-tools{margin-left:auto}.header .nav-list{gap:14px;flex-wrap:wrap}.header .nav-list>li>a{font-size:12px}}@media(max-width:560px){.header .nav-list{white-space:normal;gap:12px}.skylab-commerce-tools{gap:6px}.skylab-commerce-tools a,.skylab-search-toggle{width:32px;height:32px}.header .logo img{max-width:180px}}
+</style>
+<style id="ins-faq-left-aligned-fix">
+/* Agri-Vision Pro FAQ: explicit numbering and strict left alignment */
+.ins-faq-list{list-style:none!important;padding:0!important;margin:0!important;display:grid!important;gap:14px;counter-reset:none!important;text-align:left!important;width:100%;}
+.ins-faq-list>.ins-faq-item{counter-increment:none!important;display:grid!important;grid-template-columns:44px minmax(0,1fr)!important;gap:14px;align-items:start;padding:22px;background:#11151a;border:1px solid #2b323a;border-radius:14px;min-width:0;text-align:left!important;}
+.ins-faq-list>.ins-faq-item::before{content:none!important;display:none!important;}
+.ins-faq-number{display:flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:9px;background:#222d4a;color:#bcd0ff;font-size:15px;font-weight:800;line-height:1;}
+.ins-faq-copy{min-width:0;text-align:left!important;justify-self:stretch;}
+.ins-faq-list .ins-faq-copy h3{font-size:16px;line-height:1.45;color:#fff;margin:0 0 8px!important;text-align:left!important;font-weight:700;}
+.ins-faq-list .ins-faq-copy p{font-size:14px;line-height:1.75;color:#bdc6cf;margin:0!important;text-align:left!important;}
+.ins-faq-label{color:#bcd0ff;font-weight:800;}
+@media(max-width:560px){.ins-faq-list>.ins-faq-item{grid-template-columns:34px minmax(0,1fr)!important;gap:11px;padding:16px;}.ins-faq-number{width:30px;height:30px;font-size:14px;}}
+</style>
+</head>
+
+<body id="home" class="home preloader-active" style="background-image: url(images-vedios/bg-body.svg);">
+	<!--=============== PRELOADER ===============-->
+	<div class="preloader-cover">
+		<div class="preloader">
+			<div class="ajax-loader">
+				<div class="ajax-loader-logo">
+					<div class="ajax-loader-circle">
+						<svg class="ajax-loader-circle-spinner" viewBox="0 0 500 500" xml:space="preserve">
+							<circle cx="250" cy="250" r="239" />
+						</svg>
+					</div>
+					<div class="ajax-loader-letters"><img style="width: 90%;" src="images-vedios/FAV ICON.png" alt="" aria-hidden="true"></div>
+				</div>
+			</div>
+		</div>
+	</div>
+	<!--============= PRELOADER END =============-->
+
+	<!--=============== HEADER ===============-->
+	<header class="header">
+		<div class="container">
+			<a href="#" class="nav-btn">
+				<span></span>
+				<span></span>
+				<span></span>
+			</a>
+			<div class="row align-items-center">
+				<!--=============== LOGO ===============-->
+				<div class="col-12 col-sm-6 col-lg-3 logo-item">
+					<a href="index.html" class="logo"><img src="images-vedios/skylablogo.webp" alt="SKYLAB360 logo"></a>
+				</div>
+				<!--============= LOGO END =============-->
+				<div class="col-6 nav-menu-cover">
+					<!--============= NAV MENU =============-->
+					<nav class="nav-menu">
+						<ul class="nav-list">
+							<li><a href="index.html">Home</a></li>
+							<li class="dropdown"><a href="index.html#services">Services <i class="fa fa-angle-down" aria-hidden="true"></i></a><ul>
+								<li><a href="autonomous-navigation.html">SkyNav Autonomous Navigation System</a></li>
+								<li><a href="agrivision-pro.html">AgriVision Pro</a></li>
+								<li><a href="vtol-drones.html">VTOL Drone Development &amp; Sales</a></li>
+								<li><a href="ai-search-rescue-drone.html">AI Powered Search &amp; Rescue Drone</a></li>
+								<li><a href="creative-areilphotography.html">Creative Aerial Content</a></li>
+							</ul></li>
+							<li><a href="store.html">Store</a></li>
+							<li><a href="faq.html">FAQ</a></li>
+							<li><a href="contacts.html">Contact</a></li>
+						</ul>
+					</nav>
+					<!--=========== NAV MENU END ===========-->
+				</div><div class="skylab-commerce-tools" aria-label="Store tools">
+					<div class="skylab-commerce-wrap"><button class="skylab-search-toggle" type="button" aria-label="Search store" aria-expanded="false"><i class="fa fa-search"></i></button><form class="skylab-search-panel" action="store.html" method="get"><input name="q" type="search" placeholder="Search products…" aria-label="Search products"><button type="submit">Search</button></form></div>
+					<a href="account.html" aria-label="My account" title="My account"><i class="fa fa-user"></i></a>
+					<a href="cart.html" aria-label="Shopping cart" title="Cart"><i class="fa fa-shopping-cart"></i><span class="skylab-cart-count" data-cart-count></span></a>
+				</div>
+				<div class="col-12 col-sm-6 col-lg-3">
+					<!--============ HEADER ICON ============-->
+					<ul class="header-icon soc-link">
+						<li><a target="_blank" href="https://www.instagram.com/skylab_360?utm_source=qr&igsh=MWZkcmJ0cGo5ZmVnbQ=="><i class="fa fa-instagram" aria-hidden="true"></i></a></li>
+						<li><a target="_blank" href="https://www.youtube.com/@Skylab360YT"><i class="fa-brands fa-youtube" aria-hidden="true"></i></a></li>
+					</ul>
+					<!--========== HEADER ICON END ==========-->
+				</div>
+			</div>
+		</div>
+	</header>
+	<!--============= HEADER END =============-->
+
+	<!--============== AI POWERED SEARCH & RESCUE DRONE PAGE ==============-->
+	<main class="ins-page">
+	  <div class="ins-wrap">
+	    <section class="ins-hero" aria-labelledby="ins-title">
+	      <div>
+	        <p class="ins-eyebrow">SKYLAB360 · AI for Rescue &amp; Response</p>
+	        <h1 id="ins-title">AI Powered Search &amp; Rescue Drone</h1>
+	        <p class="ins-lead"><strong>Autonomous Exploration and Survivor Detection for Rapid Disaster Response</strong></p>
+	        <p class="ins-copy">SKYLAB360 is developing an end-to-end autonomous drone that inspects disaster sites too dangerous or hard to reach on foot. It combines multi-sensor perception, real-time 3D mapping, onboard AI detection and low-latency communication, so rescue teams can find survivors faster, even in smoke, dust, darkness and GPS-denied areas.</p>
+	      </div>
+	      <div class="ins-hero-media">
+	        <img src="images-vedios/sar-drone-prototype.webp" alt="SKYLAB360 search-and-rescue drone prototype with LiDAR sensor on top and RGB-D depth camera underneath" fetchpriority="high">
+	        <p class="ins-image-note">SKYLAB360 search-and-rescue drone prototype with LiDAR (top), onboard computer and RGB-D camera (front).</p>
+	      </div>
+	    </section>
+
+	    <section class="ins-section" aria-labelledby="ins-why-title">
+	      <div class="ins-section-head"><h2 id="ins-why-title">Why Autonomous Aerial Search Matters</h2><p>After earthquakes, collapses and industrial accidents, every minute counts, yet entering the site is often the most dangerous part of the rescue.</p></div>
+	      <div class="ins-split">
+	        <img src="images-vedios/sar-concept-render.webp" alt="Concept illustration of an autonomous search-and-rescue drone hovering over a smoke-filled disaster site" loading="lazy">
+	        <ul class="ins-list">
+	          <li><strong>Hazards to human rescuers</strong>Unstable structures, shifting debris, smoke and confined spaces slow down rescue and put teams at risk.</li>
+	          <li><strong>Limited visibility and unsafe terrain</strong>Rubble, dust and darkness hide survivors from sensors and complicate navigation.</li>
+	          <li><strong>Time-critical survival</strong>Localization delays reduce survival chances. Slow response increases mortality risk.</li>
+	          <li><strong>Limits of current SAR drones</strong>Manual piloting, GPS reliance, camera-only sensing and offboard processing struggle in collapsed or underground sites.</li>
+	        </ul>
+	      </div>
+	      <p class="ins-note">Concept illustration. Current systems also struggle to tell survivors from debris, which is why an autonomous, multi-sensor, AI-driven approach is needed.</p>
+	    </section>
+
+	    <section class="ins-section" aria-labelledby="ins-obj-title">
+	      <div class="ins-section-head"><h2 id="ins-obj-title">One System, Five Capabilities</h2><p>The objective is an end-to-end autonomous drone that handles real-time perception, mapping, planning, detection and communication in complex disaster environments.</p></div>
+	      <div class="ins-grid">
+	        <article class="ins-card text-only"><div class="ins-card-body"><span class="ins-tag">01</span><br><h3>Perception</h3><p>Fuses RGB-D, thermal and LiDAR sensing to detect debris, survivors and hazards under smoke, dust, darkness and low visibility.</p></div></article>
+	        <article class="ins-card text-only"><div class="ins-card-body"><span class="ins-tag">02</span><br><h3>Mapping</h3><p>Builds accurate, continuous 3D maps using LiDAR, IMU and visual landmarks, with real-time SLAM and precise pose estimation in GPS-denied zones.</p></div></article>
+	        <article class="ins-card text-only"><div class="ins-card-body"><span class="ins-tag">03</span><br><h3>Planning</h3><p>Computes safe, efficient flight paths from obstacle data and SLAM output for reliable navigation and obstacle avoidance in unstructured environments.</p></div></article>
+	        <article class="ins-card text-only"><div class="ins-card-body"><span class="ins-tag">04</span><br><h3>Detection</h3><p>Runs real-time AI detection and confirmation of survivors and hazards onboard, without depending on the cloud, to cut latency and avoid link failures.</p></div></article>
+	        <article class="ins-card text-only"><div class="ins-card-body"><span class="ins-tag">05</span><br><h3>Communication</h3><p>Sends prioritised mission data (survivor locations, alerts and maps) to ground control with low latency to support timely rescue decisions.</p></div></article>
+	        <article class="ins-card text-only"><div class="ins-card-body"><span class="ins-tag">06</span><br><h3>Fully Autonomous</h3><p>The drone explores, maps and detects on its own, so the operator can focus on rescue decisions rather than piloting.</p></div></article>
+	      </div>
+	    </section>
+
+	    <section class="ins-section" aria-labelledby="ins-hw-title">
+	      <div class="ins-section-head"><h2 id="ins-hw-title">Hardware Built for Edge Intelligence</h2><p>Three core components handle sensing, vision and onboard decision-making.</p></div>
+	      <div class="ins-split">
+	        <img src="images-vedios/sar-drone-prototype.webp" alt="Close-up of the prototype showing the LiDAR unit, flight electronics and depth camera" loading="lazy">
+	        <ul class="ins-list">
+	          <li><strong>LiDAR sensor</strong>Emits laser pulses to measure distance, builds accurate 3D maps of the surroundings and enables navigation without GPS.</li>
+	          <li><strong>RGB depth camera</strong>Captures colour images plus depth, determines object distance and shape, and supports human and object detection.</li>
+	          <li><strong>NVIDIA Jetson Orin Nano</strong>A high-performance edge AI computer that processes all sensor data in real time and runs the perception, SLAM and decision-making models.</li>
+	        </ul>
+	      </div>
+	      <p class="ins-note">In short: LiDAR senses the environment, the depth camera provides visual understanding, and the Jetson computer processes the data and decides.</p>
+	    </section>
+
+	    <section class="ins-section" aria-labelledby="ins-flow-title">
+	      <div class="ins-section-head"><h2 id="ins-flow-title">Autonomous Mission Workflow</h2><p>A closed-loop pipeline from take-off to operator action, tracked with performance metrics at every stage.</p></div>
+	      <div class="ins-steps six">
+	        <article class="ins-step"><div class="ins-step-num">01</div><h3>Initialize Systems</h3><p>Take-off and sensor start-up. Tracked: boot time, sensor health, GPS fix time.</p></article>
+	        <article class="ins-step"><div class="ins-step-num">02</div><h3>Explore &amp; Map</h3><p>Explores while building the map. Tracked: mapping completeness, area coverage, odometry drift.</p></article>
+	        <article class="ins-step"><div class="ins-step-num">03</div><h3>AI Perception</h3><p>Real-time survivor detection with onboard AI. Tracked: detection accuracy, false-positive rate, inference latency.</p></article>
+	        <article class="ins-step"><div class="ins-step-num">04</div><h3>Localize Detections</h3><p>Records geo-located positions. Tracked: localization error, timestamp sync, confidence score.</p></article>
+	        <article class="ins-step"><div class="ins-step-num">05</div><h3>Transmit Alerts</h3><p>Sends locations and evidence to ground station. Tracked: detection-to-alert time, throughput, packet loss.</p></article>
+	        <article class="ins-step"><div class="ins-step-num">06</div><h3>Operator Action</h3><p>Operator receives the alert and can command follow-up. Tracked: response time, mission continuity, autonomy level.</p></article>
+	      </div>
+	    </section>
+
+	    <section class="ins-section" aria-label="Mapping and exploration">
+	      <div class="ins-roadmap">
+	        <div><h2 id="sec-mapping-autonomous-exploration">Mapping &amp; Autonomous Exploration</h2><p>LiDAR SLAM turns raw range and motion data into a live map, then converts the unexplored edges of that map into goals, so the drone keeps covering new ground without a pilot, replanning in real time around obstacles.</p></div>
+	        <ul><li><strong>Sensor input:</strong> LiDAR scans and IMU pose estimates</li><li><strong>SLAM:</strong> simultaneous mapping and pose estimation</li><li><strong>Frontier detection:</strong> find unexplored regions at map edges</li><li><strong>Goal generation:</strong> prioritised, feasibility-filtered goals</li><li><strong>Path planning:</strong> collision-free paths around dynamic obstacles</li><li><strong>Execution:</strong> follow the path, replan and update the map</li></ul>
+	      </div>
+	    </section>
+
+	    <section class="ins-section" aria-labelledby="ins-ai-title">
+	      <div class="ins-section-head"><h2 id="ins-ai-title">AI-Based Survivor Detection</h2><p>RGB-D neural inference runs on the drone itself for rapid localization.</p></div>
+	      <div class="ins-steps">
+	        <article class="ins-step"><div class="ins-step-num">01</div><h3>Preprocess</h3><p>Depth frames are cleaned and aligned with RGB before inference.</p></article>
+	        <article class="ins-step"><div class="ins-step-num">02</div><h3>Onboard Inference</h3><p>Optimised deep models run on the Jetson for real-time detection.</p></article>
+	        <article class="ins-step"><div class="ins-step-num">03</div><h3>Localize</h3><p>Person position relative to the drone is estimated using depth.</p></article>
+	        <article class="ins-step"><div class="ins-step-num">04</div><h3>Flag on Map</h3><p>Detected locations are marked on the mission map for rescue teams.</p></article>
+	        <article class="ins-step"><div class="ins-step-num">05</div><h3>Prioritise Rescue</h3><p>Automated detection reduces search time and enables prioritised rescue.</p></article>
+	      </div>
+	    </section>
+
+	    <section class="ins-section" aria-labelledby="ins-res-title">
+	      <div class="ins-section-head"><h2 id="ins-res-title">Prototype Results</h2><p>Reported in SKYLAB360’s project presentation. These describe prototype progress in a demonstration scenario, not independently certified performance.</p></div>
+	      <div class="ins-split">
+	        <div>
+	          <img src="images-vedios/sar-dashboard.webp" alt="SAR drone dashboard prototype showing exploration map, AI vision feed, mission status and detection log" loading="lazy">
+	          <p class="ins-image-note">SAR drone dashboard prototype: exploration map, AI vision feed, mission status and detection log (demonstration scenario).</p>
+	        </div>
+	        <ul class="ins-list">
+	          <li><strong>End-to-end autonomy</strong>A complete mission was run across all subsystems without manual intervention.</li>
+	          <li><strong>Multi-sensor AI detection</strong>People and vehicles were detected in real time, with a confidence score for each.</li>
+	          <li><strong>Mapping and planning</strong>A continuous exploration map showed travelled and planned paths, with obstacle avoidance in flight.</li>
+	          <li><strong>Logging and communication</strong>Every detection was logged with coordinates and scene text, and sent to the dashboard in real time.</li>
+	        </ul>
+	      </div>
+	    </section>
+
+	    <section class="ins-section" aria-labelledby="ins-future-title">
+	      <div class="ins-section-head"><h2 id="ins-future-title">Roadmap: Sensors, Swarms &amp; Comms</h2><p>Planned upgrades to expand capability, robustness and scale. These are development goals, not current features.</p></div>
+	      <div class="ins-grid">
+	        <article class="ins-card text-only"><div class="ins-card-body"><span class="ins-tag">Planned</span><br><h3>Thermal &amp; Low-Visibility Sensors</h3><p>Add thermal cameras and sensors for night and smoke-filled sites, fusing the data for resilient detection.</p></div></article>
+	        <article class="ins-card text-only"><div class="ins-card-body"><span class="ins-tag">Planned</span><br><h3>Multi-Drone Swarm Coordination</h3><p>Swarm algorithms for coordinated search, area coverage and task allocation across several drones.</p></div></article>
+	        <article class="ins-card text-only"><div class="ins-card-body"><span class="ins-tag">Planned</span><br><h3>Robust AI Models</h3><p>Better handling of occlusion, noise and domain shift, validated across diverse disaster scenarios.</p></div></article>
+	        <article class="ins-card text-only"><div class="ins-card-body"><span class="ins-tag">Planned</span><br><h3>Enhanced Communications</h3><p>5G or satellite backhaul for latency-sensitive command, telemetry and swarm coordination.</p></div></article>
+	        <article class="ins-card text-only"><div class="ins-card-body"><span class="ins-tag">Planned</span><br><h3>Research &amp; Safety</h3><p>Evaluating trade-offs, orchestration strategies and the safety implications of swarm and networked operations.</p></div></article>
+	      </div>
+	    </section>
+
+	    <section class="ins-section" aria-labelledby="ins-con-title">
+	      <div class="ins-roadmap">
+	        <div><h2 id="ins-con-title">Faster Rescue, Safer Teams</h2><p>Autonomous operation in GPS-denied, hazardous environments helps speed up rescue and protect the people doing it. Specific capabilities depend on configuration, validation and applicable approvals.</p></div>
+	        <ul><li>Closed-loop system: perception, mapping, planning, detection and communication</li><li>Faster coverage with less rescuer exposure to hazards</li><li>Multi-sensor fusion and real-time SLAM for accurate survivor locations and 3D maps</li><li>Low-latency onboard AI alerts without cloud reliance</li><li>Adaptable to multiple disaster scenarios</li></ul>
+	      </div>
+	    </section>
+
+	    <section class="ins-section" aria-label="Contact SKYLAB360 about the AI search and rescue drone">
+	      <div class="ins-cta"><div><h2 id="sec-building-drones-that-go-where-people-can-t">Building Drones That Go Where People Can’t</h2><p>Interested in a pilot, research collaboration or search-and-rescue use cases? Contact SKYLAB360 to discuss your site, requirements and timeline.</p></div><a href="contacts.html">Discuss a Project <span aria-hidden="true">&nbsp;→</span></a></div>
+	    </section>
+	  </div>
+	</main>
+
+		<!--======================= FOOTER =======================-->
+		<footer>
+			<div class="container">			
+				<div class="footer-bottom">
+					<div class="row align-items-center footerr">
+						<div class="copyright">
+							<p>SKYLAB360 © <span class="js-year">2026</span>. All Rights Reserved.</p>
+						</div>
+					</div>
+				</div>	
+			</div>
+		</footer>
+		<!--===================== FOOTER END =====================-->
+
+	<!--======================= Whatsapp =======================-->
+	<a class="whatsapp" href="https://wa.me/918301083231">
+		<i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+		<span>
+			<img loading="lazy" decoding="async" src="images-vedios/icon-tab-1.svg" alt="">
+		</span>
+	</a>
+	<!--===================== Whatsapp END =====================-->
+
+	<!-- =============== STYLE =============== -->
+	<link rel="stylesheet" href="css/bootstrap-grid.css">
+	<link rel="stylesheet" href="css/font-awesome.min.css">
+	<link rel="stylesheet" href="css/style.css">
+
+	<!--=============== TEMPLATE SCRIPT ===============-->
+	<script src="js/jquery-3.7.1.min.js" defer></script>
+	<script src="js/scripts.js" defer></script>
+	<script src="js/site-search.js" defer></script>
+<script id="skylab-commerce-tools-script">(function(){var t=document.querySelector('.skylab-search-toggle'),p=document.querySelector('.skylab-search-panel');if(t&&p){t.addEventListener('click',function(){var o=p.classList.toggle('open');t.setAttribute('aria-expanded',o?'true':'false');if(o){var i=p.querySelector('input');if(i)i.focus();}});}try{var c=JSON.parse(localStorage.getItem('skylab360Cart')||'[]');document.querySelectorAll('[data-cart-count]').forEach(function(n){n.textContent=c.reduce(function(a,x){return a+(x.qty||1)},0)||'';});}catch(e){}})();</script>
+</body>
+</html>

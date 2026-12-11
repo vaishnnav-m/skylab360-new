@@ -1,0 +1,25 @@
+/* Font Awesome Free 6.5.2 (CC BY 4.0 icons, SIL OFL fonts) - self-hosted subset of the icons used on this site.
+   To add an icon: add its glyph to webfonts/ via pyftsubset and a .fa-NAME:before rule below. */
+.fa-solid,.fa-brands{-moz-osx-font-smoothing:grayscale;-webkit-font-smoothing:antialiased;display:inline-block;font-style:normal;font-variant:normal;line-height:1;text-rendering:auto}
+.fa-solid{font-family:"Font Awesome 6 Free";font-weight:900}
+.fa-brands{font-family:"Font Awesome 6 Brands";font-weight:400}
+@font-face{font-family:"Font Awesome 6 Free";font-style:normal;font-weight:900;font-display:swap;src:url(../webfonts/fa-solid-subset.woff2) format("woff2")}
+@font-face{font-family:"Font Awesome 6 Brands";font-style:normal;font-weight:400;font-display:swap;src:url(../webfonts/fa-brands-subset.woff2) format("woff2")}
+.fa-arrow-right:before{content:"\f061"}
+.fa-plane-up:before{content:"\e22d"}
+.fa-tower-cell:before{content:"\e585"}
+.fa-shield-halved:before{content:"\f3ed"}
+.fa-seedling:before{content:"\f4d8"}
+.fa-screwdriver-wrench:before{content:"\f7d9"}
+.fa-rotate:before{content:"\f2f1"}
+.fa-plane:before{content:"\f072"}
+.fa-photo-film:before{content:"\f87c"}
+.fa-map-location-dot:before{content:"\f5a0"}
+.fa-location-arrow:before{content:"\f124"}
+.fa-leaf:before{content:"\f06c"}
+.fa-industry:before{content:"\f275"}
+.fa-gears:before{content:"\f085"}
+.fa-crosshairs:before{content:"\f05b"}
+.fa-box-open:before{content:"\f49e"}
+.fa-youtube:before{content:"\f167"}
+.fa-whatsapp:before{content:"\f232"}

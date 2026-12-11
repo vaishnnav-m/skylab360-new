@@ -3439,3 +3439,128 @@ i.fa-brands.fa-whatsapp{
 		word-break: break-all;
 	}
 }
+
+
+/* SKYLAB360 dark visual refresh: feature pages and Store */
+body { background-color:#080c11 !important; color:#dce5ef; }
+.s-we-offer, .s-we-offer .container { background:#0b1118 !important; color:#dce5ef !important; }
+.s-we-offer h2, .s-we-offer h3, .s-we-offer strong { color:#f4f7fb; }
+.s-we-offer p, .s-we-offer li, .s-we-offer .slogan { color:#b6c3d2; }
+.page-title { background-color:#0b1118 !important; background-position:center; background-size:cover; }
+.skylab-feature-grid,.skylab-vtol-gallery,.skylab-store { max-width:1160px; margin:28px auto; padding:24px; color:#eaf0f7; background:#0b1118; border:1px solid #202c39; border-radius:18px; }
+.skylab-feature-grid { display:grid; grid-template-columns:1.1fr 1fr; gap:28px; align-items:center; }
+.skylab-feature-media { position:relative; overflow:hidden; border-radius:13px; min-height:300px; }
+.skylab-feature-media img { width:100%; height:100%; min-height:300px; object-fit:cover; display:block; }
+.skylab-media-caption { position:absolute; left:0; right:0; bottom:0; padding:18px; color:#fff; background:linear-gradient(transparent,rgba(0,0,0,.85)); font-weight:700; }
+.skylab-feature-copy h2,.skylab-vtol-intro h2 { color:#f6f8fb; margin:8px 0 12px; }
+.skylab-feature-copy p,.skylab-feature-copy li,.skylab-vtol-intro p,.skylab-vtol-video p { color:#b6c3d2; line-height:1.75; }
+.skylab-kicker { color:#62d9b0; font-size:11px; font-weight:800; letter-spacing:2px; }
+.skylab-cta { display:inline-flex; gap:18px; align-items:center; margin-top:12px; padding:12px 17px; color:#06120f !important; background:#62d9b0; border-radius:8px; font-weight:800; text-decoration:none !important; }
+.skylab-vtol-gallery { padding:28px; }
+.skylab-vtol-images { display:grid; grid-template-columns:1fr 1fr; gap:18px; margin:20px 0; }
+.skylab-vtol-images figure { margin:0; overflow:hidden; border:1px solid #263342; background:#101923; border-radius:12px; }
+.skylab-vtol-images img { display:block; width:100%; height:320px; object-fit:cover; }
+.skylab-vtol-images figcaption { padding:12px 14px; color:#c4d0dd; font-size:13px; }
+.skylab-vtol-video { display:grid; grid-template-columns:1.25fr 1fr; gap:22px; align-items:center; margin-top:24px; }
+.skylab-vtol-video video { width:100%; max-height:460px; background:#000; border-radius:12px; }
+.skylab-store { max-width:1240px; padding:32px; margin:34px auto 60px; }
+.skylab-store-heading { text-align:center; margin:8px auto 30px; max-width:700px; }
+.skylab-store-heading h1 { color:#f6f8fb; font-size:clamp(28px,4vw,44px); margin:10px 0; }
+.skylab-store-heading p { color:#aebccc; }
+.skylab-product-card { display:grid; grid-template-columns:1.05fr 1fr; gap:32px; padding:22px; background:#101923; border:1px solid #293746; border-radius:16px; }
+.skylab-product-main { width:100%; height:400px; object-fit:cover; border-radius:12px; }
+.skylab-product-thumbs { display:grid; grid-template-columns:1fr 1fr; gap:12px; margin-top:12px; }
+.skylab-product-thumbs img { width:100%; height:125px; object-fit:cover; border-radius:9px; border:1px solid #293746; }
+.skylab-product-details h2 { color:#f6f8fb; margin:10px 0; font-size:28px; }
+.skylab-product-details p,.skylab-product-details li { color:#b7c4d3; line-height:1.7; }
+.skylab-price { color:#62d9b0 !important; font-size:32px; font-weight:850; margin:4px 0; }
+.skylab-tax-note,.skylab-disclaimer { font-size:12px; color:#91a1b2 !important; }
+.skylab-product-tag { display:inline-block; color:#62d9b0; font-size:11px; font-weight:800; letter-spacing:1.5px; }
+@media(max-width:760px) { .skylab-feature-grid,.skylab-vtol-video,.skylab-product-card { grid-template-columns:1fr; } .skylab-vtol-images { grid-template-columns:1fr; } .skylab-vtol-images img { height:260px; } .skylab-product-main { height:300px; } .skylab-store,.skylab-vtol-gallery,.skylab-feature-grid { padding:17px; margin-left:12px; margin-right:12px; } }
+
+/* SKYLAB360 premium dark navigation and product storytelling */
+.header .nav-menu .nav-list>li>a{color:#eef4fb!important}.header .nav-menu .nav-list>li>a:hover,.header .nav-menu .nav-list>li>a:focus{color:#79c9ff!important}.header .nav-menu .nav-list>li>ul{background:#0d141d!important;border:1px solid #26384a!important;box-shadow:0 16px 40px rgba(0,0,0,.42)}.header .nav-menu .nav-list>li>ul a{color:#dbe6f1!important}.header .nav-menu .nav-list>li>ul a:hover{background:#142638!important;color:#8bd1ff!important}.skylab-feature-grid{background:linear-gradient(145deg,#101923,#0a1017)!important;border-color:#253444!important;box-shadow:0 18px 48px rgba(0,0,0,.22)}.skylab-feature-copy h2{color:#f4f8fc!important}.skylab-feature-copy p,.skylab-feature-copy li{color:#aebccc!important}.skylab-vtol-gallery{background:#0b1118!important;border-color:#253444!important}.skylab-vtol-intro h2{color:#f3f8fd!important}.skylab-vtol-intro p,.skylab-vtol-video p{color:#aebccc!important}.skylab-vtol-images figure{background:#111a24!important;border-color:#293746!important}.skylab-vtol-images figcaption{color:#bdcad8!important}
+
+
+/* SkyNav premium visual storytelling and consistent store alignment */
+.skynav-visual-section{max-width:1160px;margin:46px auto 0;padding:0 0 10px;clear:both}
+.skynav-section-heading{max-width:760px;margin:0 auto 25px;text-align:center;padding:0 18px}
+.skynav-section-heading h2{font-size:clamp(27px,3vw,39px);line-height:1.15;letter-spacing:-.03em;margin:10px 0 12px;color:#f4f8fc!important}
+.skynav-section-heading p{font-size:14px;line-height:1.8;color:#aebccc!important;margin:0 auto;max-width:680px}
+.skynav-visual-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;align-items:stretch}
+.skynav-visual-card{min-width:0;overflow:hidden;border-radius:15px;border:1px solid #253444;background:linear-gradient(155deg,#111b26,#0a1017);box-shadow:0 14px 34px rgba(0,0,0,.2);transition:transform .22s ease,border-color .22s ease}
+.skynav-visual-card:hover{transform:translateY(-4px);border-color:#3c6582}
+.skynav-visual-card>img{display:block;width:100%;height:155px;object-fit:cover;background:#111923;border-bottom:1px solid #253444}
+.skynav-card-copy{padding:17px 16px 19px}
+.skynav-card-copy>span{font-size:9px;letter-spacing:.13em;font-weight:850;color:#62d9b0}
+.skynav-card-copy h3{font-size:16px;line-height:1.35;color:#f4f8fc;margin:9px 0 8px}
+.skynav-card-copy p{font-size:12px;line-height:1.7;color:#aebccc;margin:0}
+.skynav-applications{margin-top:52px;padding-bottom:25px}
+.skynav-app-grid .skynav-visual-card>img{height:145px}
+/* Keep Store sections on one shared width and aligned to the page container. */
+.skylab-store-page{padding-left:0;padding-right:0}
+.skylab-store-page>.container{width:100%;max-width:1240px;padding-left:20px;padding-right:20px;margin-left:auto;margin-right:auto}
+.skylab-store-hero,.skylab-store-product,.store-process{width:100%;max-width:none;margin-left:0;margin-right:0}
+.skylab-store-product{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:stretch}
+.store-product-media,.store-product-info{min-width:0}
+.store-product-media .store-main-img{height:clamp(280px,34vw,420px);object-fit:contain;background:#0a1017}
+.store-thumbs img{height:clamp(82px,10vw,120px);object-fit:cover}
+.store-product-info{justify-content:center}
+.store-process{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media(max-width:980px){.skynav-visual-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.skynav-visual-card>img{height:190px}}
+@media(max-width:760px){.skynav-visual-section{margin:34px 12px 0}.skynav-visual-grid{grid-template-columns:1fr;gap:13px}.skynav-visual-card{display:grid;grid-template-columns:120px minmax(0,1fr);align-items:stretch}.skynav-visual-card>img,.skynav-app-grid .skynav-visual-card>img{height:100%;min-height:150px;border-bottom:0;border-right:1px solid #253444}.skynav-card-copy{padding:14px 13px}.skynav-card-copy h3{font-size:15px}.skylab-store-page>.container{padding-left:12px;padding-right:12px}.skylab-store-hero,.skylab-store-product,.store-process{margin-left:0;margin-right:0}.skylab-store-product{grid-template-columns:1fr}.store-product-media{border-right:0;border-bottom:1px solid #273443}.store-product-media .store-main-img{height:280px}.store-process{grid-template-columns:1fr}.store-process article{padding:18px}}
+@media(max-width:390px){.skynav-visual-card{grid-template-columns:100px minmax(0,1fr)}.skynav-card-copy{padding:12px}.skynav-card-copy p{font-size:11px}}
+
+
+/* Premium visual VTOL service and application cards */
+.skylab-vtol-mini-points{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:22px 0 4px}
+.skylab-vtol-mini-points>div{display:flex;align-items:center;gap:10px;min-height:66px;padding:13px;background:#111c27;border:1px solid #293a4c;border-radius:12px;color:#dce8f4;font-size:13px;line-height:1.45}
+.skylab-vtol-mini-points i{font-size:19px;color:#79c9ff;flex:0 0 auto}
+.skylab-vtol-section-heading{max-width:1160px;margin:46px auto 22px;padding:0 4px;text-align:left}
+.skylab-vtol-section-heading .expt{margin:7px 0 8px;color:#f3f7fb;font-size:clamp(25px,3vw,36px);font-weight:700;letter-spacing:-.5px}
+.skylab-vtol-section-heading>p{max-width:760px;margin:0;color:#aebccc;line-height:1.75}
+.skylab-vtol-service-grid{max-width:1160px;margin:0 auto;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.skylab-vtol-info-card{position:relative;min-height:238px;padding:23px 21px;background:linear-gradient(145deg,#121d28,#0b121a);border:1px solid #263646;border-radius:16px;overflow:hidden;transition:transform .2s ease,border-color .2s ease,box-shadow .2s ease}
+.skylab-vtol-info-card:hover{transform:translateY(-4px);border-color:#4c8db7;box-shadow:0 16px 36px #0005}
+.skylab-vtol-card-icon{display:grid;place-items:center;width:49px;height:49px;border-radius:13px;background:#183247;color:#8bd2ff;font-size:21px;margin-bottom:22px}
+.skylab-card-number{position:absolute;right:19px;top:19px;color:#526578;font-size:12px;font-weight:700;letter-spacing:1px}
+.skylab-vtol-info-card h3{margin:0 0 10px;color:#f2f6fa;font-size:18px;line-height:1.35}
+.skylab-vtol-info-card p{margin:0;color:#aebccc;font-size:14px;line-height:1.7}
+.skylab-vtol-app-heading{margin-top:52px}
+.skylab-vtol-app-grid{max-width:1160px;margin:0 auto;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.skylab-vtol-app-card{position:relative;display:flex;align-items:flex-end;min-height:260px;overflow:hidden;border:1px solid #2b3b4c;border-radius:16px;background-color:#101a24;background-size:cover;background-position:center;isolation:isolate}
+.skylab-vtol-app-card:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(3,8,13,.08) 5%,rgba(3,8,13,.92) 100%);transition:background .2s ease}
+.skylab-vtol-app-card:hover:before{background:linear-gradient(180deg,rgba(3,8,13,.02) 0%,rgba(3,8,13,.96) 100%)}
+.skylab-app-agri{background-image:url('../images-vedios/agri-paddy.webp')}
+.skylab-app-infra{background-image:url('../images-vedios/Railway.jpg')}
+.skylab-app-survey{background-image:url('../images-vedios/Highway.jpg')}
+.skylab-app-industry{background-image:url('../images-vedios/droneinspection_banner.webp')}
+.skylab-vtol-app-overlay{width:100%;padding:22px 19px 20px;color:#fff}
+.skylab-vtol-app-overlay>i{display:grid;place-items:center;width:42px;height:42px;margin-bottom:15px;border-radius:12px;background:#7acaff22;border:1px solid #8bd2ff70;color:#a8ddff;font-size:19px}
+.skylab-vtol-app-overlay h3{margin:0 0 8px;color:#fff;font-size:18px;line-height:1.35}
+.skylab-vtol-app-overlay p{margin:0;color:#d1dce7;font-size:13px;line-height:1.65}
+@media(max-width:1000px){.skylab-vtol-service-grid,.skylab-vtol-app-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.skylab-vtol-section-heading{margin-left:16px;margin-right:16px}}
+@media(max-width:600px){.skylab-vtol-mini-points{grid-template-columns:1fr}.skylab-vtol-service-grid,.skylab-vtol-app-grid{grid-template-columns:1fr;margin-left:14px;margin-right:14px}.skylab-vtol-info-card{min-height:unset}.skylab-vtol-app-card{min-height:235px}.skylab-vtol-section-heading{margin-top:35px;margin-left:14px;margin-right:14px}}
+
+/* ===== Header search: visible typing + suggestions (v9) ===== */
+.header .skylab-search-panel{flex-wrap:nowrap;align-items:center}
+.header .skylab-search-panel input[type="search"]{display:block;width:260px;max-width:60vw;height:40px;padding:8px 12px;background:#fff;color:#0b1620;-webkit-text-fill-color:#0b1620;caret-color:#0b1620;border:1px solid #9fb6c9;border-radius:7px;font:500 14px/1.3 'Open Sans',Arial,sans-serif}
+.header .skylab-search-panel input[type="search"]:focus{border-color:#45a7ef;outline:0;box-shadow:0 0 0 3px rgba(69,167,239,.3)}
+.header .skylab-search-panel input[type="search"]::placeholder{color:#5b6b7a;opacity:1;font-weight:500}
+.header .skylab-search-panel button{height:40px;cursor:pointer}
+.skylab-search-results{position:absolute;top:calc(100% + 6px);left:0;right:0;margin:0;padding:6px;list-style:none;background:#0c131b;border:1px solid #293b4c;border-radius:12px;box-shadow:0 12px 35px #0009;max-height:60vh;overflow:auto;z-index:1001}
+.skylab-search-results[hidden]{display:none}
+.skylab-search-results li{padding:9px 10px;border-radius:8px;cursor:pointer;color:#eaf4ff;line-height:1.35}
+.skylab-search-results li b{display:block;font-size:14px;color:#fff;font-weight:700}
+.skylab-search-results li .pg{display:inline-block;margin-top:2px;font-size:11px;letter-spacing:.04em;text-transform:uppercase;color:#70c8ff}
+.skylab-search-results li small{display:block;margin-top:3px;font-size:12px;color:#9fb0c0}
+.skylab-search-results li:hover,.skylab-search-results li.on{background:#173047}
+.skylab-search-results li.none{cursor:default;color:#b9c7d6;font-size:13px}
+h1[id],h2[id],h3[id],article[id],section[id]{scroll-margin-top:120px}
+.skylab-search-hit{outline:2px solid #70c8ff;outline-offset:8px;border-radius:6px;animation:skylabHit 1.2s ease-in-out 3}
+@keyframes skylabHit{50%{outline-color:transparent}}
+@media(max-width:560px){.header .skylab-search-panel{right:8px;left:8px}.header .skylab-search-panel input[type="search"]{flex:1;width:auto;max-width:none}}
+/* ===== Cart count badge sits on the cart icon (v10) ===== */
+.skylab-commerce-tools a{position:relative;overflow:visible}
+.skylab-commerce-tools .skylab-cart-count{position:absolute;top:-6px;right:-6px;pointer-events:none;padding:0 4px;box-sizing:border-box;border-radius:999px;line-height:16px;z-index:2}
+.skylab-cart-count:empty{display:none!important}

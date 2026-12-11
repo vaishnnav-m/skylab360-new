@@ -1,4 +1,4 @@
-$( window ).on( 'load', function(){
+$(function(){
 
 	/**
 	 *-------------------------- MENU -------------------------
@@ -393,7 +393,7 @@ $( window ).on( 'load', function(){
 	/**
 	 *---------------------- LAZY  ---------------------
 	*/
-	if( $( '.lazy' )[0] ){
+	if( $( '.lazy' )[0] && $.fn.Lazy ){
 		$('.lazy').Lazy({
 			effect: "fadeIn",
 			effectTime: 500,
@@ -422,32 +422,14 @@ $( window ).on( 'load', function(){
 
 	}).trigger( 'scroll.myTemplate' );
 
-	/**
-	 *------------------------ CURSOR -----------------------
-	*/
-	$( 'body' ).append( '<span class="cursor-secondary"></span><span class="cursor-primary"><span></span></span>' );
-	$( '*' ).css( 'cursor', 'none' );
-
-	var cursor = $( '.cursor-secondary, .cursor-primary' ),
-		interactiveElement = 'a, li.dropdown, a[href="#"], button, input[type="submit"], li.item, .main-slide-nav .img-cover, .slick-arrow, input[type="checkbox"]';
-
-	$( document )
-	.on( 'mousemove.myTemplate', function( event ){
-		if( $('body.isMobile')[0] ) return;
-		cursor.css( 'left', event.clientX + 'px' );
-		cursor.css( 'top', event.clientY + 'px' );
-	} )
-	.on( 'mouseenter', interactiveElement, function() {
-		if( $('body.isMobile')[0] ) return;
-		cursor.addClass( 'animateCursor' );
-	})
-	.on( 'mouseleave', interactiveElement, function() {
-		if( $('body.isMobile')[0] ) return;
-		cursor.removeClass( 'animateCursor' );
-	}).trigger( 'mousemove.myTemplate' );
+	/* Custom cursor removed: the normal system cursor is faster and more accessible. */
 
 	/**
 	 *------------------------ PRELOADER -----------------------
 	*/
 	$( 'body' ).removeClass( 'preloader-active' );
 });
+
+
+/* Keep footer year current */
+document.querySelectorAll('.js-year').forEach(function (n) { n.textContent = new Date().getFullYear(); });
